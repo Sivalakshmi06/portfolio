@@ -1,0 +1,47 @@
+# Source control
+.git/
+.gitignore
+
+# Dependencies (not needed for static sites)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Development files
+*.md
+README.md
+CHANGELOG.md
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Environment files (if any)
+.env*
+
+# Build tools config (not needed for static HTML/CSS)
+webpack.config.js
+rollup.config.js
+vite.config.js
+package.json
+
+# Testing
+test/
+tests/
+__tests__/
+*.test.js
+*.spec.js
+
+# Documentation
+docs/
