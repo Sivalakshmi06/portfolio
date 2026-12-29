@@ -11,7 +11,7 @@ function Hero() {
     <section id="hero" className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 min-h-screen flex items-center justify-center bg-gradient-to-b from-navy to-dark-blue">
       <div className="max-w-6xl mx-auto w-full">
         {/* Left Content - Full Width */}
-        <div className="animate-slide-up text-center md:text-left"
+        <div className="animate-slide-up text-center md:text-left">
           <div className="mb-6">
             <span className="inline-block px-4 py-2 bg-orange/20 text-orange rounded-full text-sm font-semibold">
               Welcome to my portfolio
