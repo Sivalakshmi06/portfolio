@@ -26,7 +26,7 @@ function About() {
   ]
 
   return (
-    <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 bg-navy">
+    <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 bg-dark-blue">
       <div className="max-w-6xl mx-auto">
         {/* Section Title */}
         <div className="text-center mb-16">

@@ -9,6 +9,8 @@ export default {
       colors: {
         navy: '#0f1419',
         'navy-dark': '#0a0d12',
+        'dark-blue': '#1a3a52',
+        'dark-blue-light': '#2a4a62',
         orange: '#ff6b35',
         'orange-light': '#ff8c5a',
       },

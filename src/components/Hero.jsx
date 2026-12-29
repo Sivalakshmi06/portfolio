@@ -8,10 +8,10 @@ function Hero() {
   }
 
   return (
-    <section id="hero" className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 min-h-screen flex items-center justify-center">
-      <div className="max-w-6xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
-        {/* Left Content */}
-        <div className="animate-slide-up">
+    <section id="hero" className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 min-h-screen flex items-center justify-center bg-gradient-to-b from-navy to-dark-blue">
+      <div className="max-w-6xl mx-auto w-full">
+        {/* Left Content - Full Width */}
+        <div className="animate-slide-up text-center md:text-left"
           <div className="mb-6">
             <span className="inline-block px-4 py-2 bg-orange/20 text-orange rounded-full text-sm font-semibold">
               Welcome to my portfolio
@@ -78,25 +78,7 @@ function Hero() {
           </div>
         </div>
 
-        {/* Right - Profile Image */}
-        <div className="flex justify-center animate-fade-in">
-          <div className="relative w-80 h-80">
-            {/* Placeholder with glassmorphism */}
-            <div className="absolute inset-0 glass rounded-2xl flex items-center justify-center">
-              <div className="text-center">
-                <div className="w-64 h-64 bg-gradient-to-br from-orange/30 to-orange-light/20 rounded-xl flex items-center justify-center">
-                  <span className="text-gray-400 text-center">
-                    <p className="text-lg font-semibold mb-2">Profile Image</p>
-                    <p className="text-sm">Replace with your photo</p>
-                  </span>
-                </div>
-              </div>
-            </div>
 
-            {/* Decorative elements */}
-            <div className="absolute -inset-4 bg-gradient-to-r from-orange to-orange-light opacity-20 blur-2xl rounded-2xl -z-10"></div>
-          </div>
-        </div>
       </div>
     </section>
   )
